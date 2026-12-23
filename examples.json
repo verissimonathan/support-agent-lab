@@ -1,0 +1,5 @@
+{
+  "standard": [{"order":"A","type":"refund","critical":false,"cents":500}],
+  "approved": [{"order":"B","type":"approve","cents":9000},{"order":"B","type":"refund","critical":true,"cents":9000}],
+  "too early": [{"order":"C","type":"refund","critical":true,"cents":9000},{"order":"C","type":"approve","cents":9000}]
+}
